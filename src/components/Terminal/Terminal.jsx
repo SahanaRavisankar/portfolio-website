@@ -46,7 +46,7 @@ export default function Terminal() {
       </div>
       <form className="cmd" onSubmit={submit}>
         <label htmlFor="cmd-input">&gt;</label>
-        <input id="cmd-input" value={value} onChange={(e) => setValue(e.target.value)} autoComplete="off" autoCapitalize="off" placeholder="try: whoami" />
+        <input id="cmd-input" enterKeyHint="go" value={value} onChange={(e) => setValue(e.target.value)} autoComplete="off" autoCapitalize="off" placeholder="try: whoami" />
       </form>
       <div className="chips">
         {chips.map((c) => (
