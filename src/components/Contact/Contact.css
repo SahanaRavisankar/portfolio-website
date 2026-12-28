@@ -12,3 +12,4 @@
   .contact { grid-template-columns: 1fr; }
   .btn { width: 100%; }
 }
+.contact textarea { resize: none; }
