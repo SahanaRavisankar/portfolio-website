@@ -32,6 +32,8 @@ export default function ContactForm() {
     if (!formKey) return setStatus(`This form isn't switched on yet. Please email ${contact.email}.`);
     if (!data.get('h-captcha-response')) return setStatus('Please tick the "I am human" box.');
 
+    // hCaptcha mimics reCAPTCHA with this extra field, which Web3Forms rejects as a paid feature.
+    data.delete('g-recaptcha-response');
     data.append('access_key', formKey);
     data.append('subject', 'New message from your portfolio');
     setSent(false);
