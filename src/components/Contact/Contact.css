@@ -1,0 +1,14 @@
+#contact { background: radial-gradient(ellipse 80% 45% at 50% 100%, #ff8a2a66, #0000), linear-gradient(#2e1610, #4a1c0f); }
+.contact { display: grid; gap: 36px; grid-template-columns: 1fr 1.2fr; }
+.links { list-style: none; display: grid; gap: 12px; margin-top: 16px; font-weight: 700; }
+.links a { display: flex; align-items: center; gap: 10px; overflow-wrap: anywhere; }
+.links svg { flex: none; width: 20px; height: 20px; color: var(--gold); }
+.contact label { display: block; font-family: var(--px); font-size: 10px; margin-bottom: 8px; }
+.contact input, .contact textarea { width: 100%; font: inherit; font-size: 16px; padding: 12px; background: #fff3da; border: 3px solid #6b3f1d; border-radius: 10px; margin-bottom: 18px; }
+.sent { margin-top: 14px; font-weight: 700; }
+.sent.success { background: var(--mint); color: var(--ink); border-radius: 10px; padding: 12px 16px; }
+@media (min-width: 1181px) { #contact .gate { right: calc(50% - 570px); } }
+@media (max-width: 700px) {
+  .contact { grid-template-columns: 1fr; }
+  .btn { width: 100%; }
+}

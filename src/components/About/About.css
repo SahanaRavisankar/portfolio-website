@@ -1,0 +1,4 @@
+#about { background: radial-gradient(ellipse 50% 45% at 12% 40%, #ffb02e2e, #0000), linear-gradient(#17533a, #0f3b2a); }
+@media (min-width: 1181px) { #about .gate { left: calc(50% - 570px); } }
+.outside { grid-column: 1 / -1; }
+.outside p { margin-bottom: 10px; }

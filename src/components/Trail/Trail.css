@@ -1,0 +1,2 @@
+.trail { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 1; }
+.trail path { fill: none; stroke: #e8c98a; stroke-width: 15; stroke-linecap: round; stroke-dasharray: 4 46; opacity: .45; }

@@ -1,0 +1,3 @@
+.downloads { margin-top: 30px; }
+.formats { display: flex; flex-wrap: wrap; gap: 12px; }
+.formats .btn { text-decoration: none; }

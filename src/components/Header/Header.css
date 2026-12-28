@@ -1,0 +1,13 @@
+.header { position: sticky; top: 0; z-index: 10; background: #3a170ee6; box-shadow: 0 6px 20px #0004; }
+.bar { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; }
+.logo { font-family: var(--px); font-size: 13px; text-decoration: none; }
+.logo span { color: var(--gold); }
+nav { display: flex; gap: 8px; }
+nav a { font-family: var(--px); font-size: 10px; text-decoration: none; padding: 10px 12px; border: 3px solid transparent; }
+nav a:hover, nav a.on { background: var(--gold); color: var(--ink); border-color: var(--gold); border-radius: 8px; }
+
+@media (max-width: 700px) {
+  /* handheld: nav becomes a thumb-friendly bottom bar */
+  nav { position: fixed; left: 0; right: 0; bottom: 0; background: #3a170e; display: grid; grid-template-columns: repeat(4, 1fr); padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); }
+  nav a { text-align: center; font-size: 9px; padding: 13px 2px; }
+}

@@ -1,0 +1,6 @@
+#skills { background: radial-gradient(ellipse 55% 45% at 10% 55%, #a6e22e26, #0000), linear-gradient(#2b2a14, #2e1610); }
+.skills-grid { grid-template-columns: repeat(2, 1fr); }
+.slots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 8px; }
+.slots span { border: 3px solid #6b3f1d; background: #fff8e8; border-radius: 8px; padding: 6px 12px; font-weight: 700; font-size: 14px; display: grid; place-items: center; text-align: center; }
+@media (min-width: 1181px) { #skills .gate { left: calc(50% - 570px); } }
+@media (max-width: 700px) { .skills-grid { grid-template-columns: 1fr; } }

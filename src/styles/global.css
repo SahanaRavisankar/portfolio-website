@@ -1,0 +1,24 @@
+:root {
+  --ink: #1c160d;
+  --paper: #fff3da;
+  --pink: #ff5d8f;
+  --yellow: #ffd23f;
+  --mint: #3ddc97;
+  --gold: #ffc43d;
+  --px: "Press Start 2P", monospace;
+  --body: "Space Grotesk", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+body { font-family: var(--body); background: #17533a; color: var(--paper); line-height: 1.6; overflow-x: hidden; }
+h1, h2, h3 { font-family: var(--px); line-height: 1.4; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+main { position: relative; overflow: hidden; }
+
+@media (max-width: 700px) {
+  body { padding-bottom: 80px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

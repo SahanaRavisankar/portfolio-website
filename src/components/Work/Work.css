@@ -1,0 +1,9 @@
+#work { background: radial-gradient(ellipse 55% 40% at 90% 45%, #ff6b3d30, #0000), linear-gradient(#0f3b2a, #2b2a14); }
+.quests { list-style: none; padding-left: 26px; display: grid; gap: 28px; }
+.quests > li { position: relative; }
+.quests > li::before { content: "★"; position: absolute; left: -43px; top: 18px; width: 28px; height: 28px; background: var(--gold); color: var(--ink); border: 3px solid var(--ink); border-radius: 50%; display: grid; place-items: center; font-size: 14px; }
+.quests ul { padding-left: 18px; margin-top: 8px; }
+.quest-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.quest-head h3 { margin: 0; }
+.logo-badge { flex: none; width: 44px; height: 44px; display: grid; place-items: center; background: #fff; border: 2px solid #6b3f1d; border-radius: 10px; font-size: 26px; }
+@media (min-width: 1181px) { #work .gate { right: calc(50% - 570px); } }
